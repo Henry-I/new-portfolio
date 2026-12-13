@@ -1,14 +1,4 @@
-
-/*
-    Portfolio Website
-    Custom JavaScript functionality
-
-    Features will be added as development progresses.
-*/
-
-// =================================
-// PROJECT FILTERING
-// =================================
+// Project filtering
 
 const filterButtons = document.querySelectorAll(".filter-btn");
 
@@ -21,7 +11,6 @@ filterButtons.forEach(button => {
 
         const selectedCategory = button.dataset.filter;
 
-        // Update the active filter button
 
         filterButtons.forEach(btn => {
             btn.classList.remove("active");
@@ -29,8 +18,6 @@ filterButtons.forEach(button => {
 
         button.classList.add("active");
 
-
-        // Filter the project cards
 
         projectItems.forEach(project => {
 
@@ -56,9 +43,7 @@ filterButtons.forEach(button => {
 });
 
 
-// =================================
-// SKILLS FILTERING
-// =================================
+// skill filtering
 
 const skillButtons = document.querySelectorAll(".skill-filter");
 
@@ -71,8 +56,6 @@ skillButtons.forEach(button => {
 
         const selectedSkill = button.dataset.skillFilter;
 
-        // Update active button
-
         skillButtons.forEach(btn => {
             btn.classList.remove("active");
             btn.setAttribute("aria-pressed", "false");
@@ -80,9 +63,6 @@ skillButtons.forEach(button => {
 
         button.classList.add("active");
         button.setAttribute("aria-pressed", "true");
-
-
-        // Filter skill categories
 
         skillGroups.forEach(group => {
 

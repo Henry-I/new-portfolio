@@ -29,9 +29,7 @@ body {
 }
 
 
-/* =================================
-   NAVIGATION
-================================= */
+/*nav*/
 
 .navbar {
     background-color: rgba(9, 9, 9, 0.97);
@@ -70,9 +68,7 @@ body {
 }
 
 
-/* =================================
-   HERO SECTION
-================================= */
+/*Hero*/
 
 .hero-section {
     min-height: 100vh;
@@ -113,9 +109,7 @@ body {
 }
 
 
-/* =================================
-   BUTTONS
-================================= */
+/*buttons*/
 
 .btn-primary-custom {
     background-color: var(--accent);
@@ -151,9 +145,7 @@ body {
 }
 
 
-/* =================================
-   HERO DETAILS
-================================= */
+/*hero details*/
 
 .hero-details {
     display: flex;
@@ -171,9 +163,7 @@ body {
 }
 
 
-/* =================================
-   PROFILE PLACEHOLDER
-================================= */
+/*profile placeholder*/
 
 .profile-placeholder {
     padding:0;
@@ -216,9 +206,7 @@ body {
 }
 
 
-/* =================================
-   HERO INDEX
-================================= */
+/*hero section*/
 
 .hero-index {
     position: absolute;
@@ -230,9 +218,7 @@ body {
 }
 
 
-/* =================================
-   RESPONSIVE DESIGN
-================================= */
+/*more responsive tweaks*/
 
 @media (max-width: 991px) {
 
@@ -285,9 +271,7 @@ body {
 
 
 
-/* =================================
-   CONTENT SECTIONS
-================================= */
+/*content section*/
 
 .content-section {
     padding: 110px 0;
@@ -313,8 +297,7 @@ body {
 }
 
 
-/* =================================
-   About Me*/
+/*About Me*/
 
 .about-intro {
     color: #FFFFFF;
@@ -325,8 +308,7 @@ body {
 }
 
 
-/* =================================
-   Education*/
+/* Education*/
 
 .education-card {
     border: 1px solid var(--border);
@@ -376,8 +358,7 @@ body {
 }
 
 
-/* =================================
-   grades*/
+/*grades*/
 
 .grades-heading {
     margin-top: 65px;
@@ -424,7 +405,7 @@ body {
 }
 
 
-/* ================================
+/*
 working mobile fixes
 */
 
@@ -459,9 +440,7 @@ working mobile fixes
 
 
 
-/* =================================
-   ACADEMIC FOCUS
-================================= */
+/*acedemic focus*/
 
 .academic-focus {
     margin-top: 55px;
@@ -507,9 +486,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   projects
-================================= */
+/*projects*/
 
 .projects-heading {
     max-width: 700px;
@@ -517,9 +494,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   project filtering
-================================= */
+/*project filtering*/
 
 .project-filters {
     display: flex;
@@ -548,9 +523,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   project cards
-================================= */
+/*project cards*/
 
 .project-card {
     height: 100%;
@@ -592,9 +565,7 @@ working mobile fixes
 
 
 
-/* =================================
-   PROJECT VISUALS
-================================= */
+/* project visuals */
 
 .project-visual {
     height: 190px;
@@ -632,9 +603,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   project tech
-================================= */
+/*project tech*/
 
 .project-technologies {
     display: flex;
@@ -651,9 +620,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   visibility Project
-================================= */
+/* visibility Project */
 
 .project-item {
     transition: opacity 0.2s ease;
@@ -664,9 +631,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   mobile fixes Project
-================================= */
+/* mobile fixes Project */
 
 @media (max-width: 576px) {
 
@@ -694,9 +659,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   EXPERIENCE SECTION
-================================= */
+/* experience */
 
 .experience-intro {
     max-width: 650px;
@@ -767,9 +730,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   EXPERIENCE RESPONSIVENESS
-================================= */
+/* experience responsiveness */
 
 @media (max-width: 767px) {
 
@@ -790,9 +751,7 @@ working mobile fixes
 
 }
 
-/* =================================
-   SKILLS SECTION
-================================= */
+/* skills */
 
 .skills-intro {
     max-width: 650px;
@@ -800,9 +759,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   SKILL FILTERS
-================================= */
+/* skill filters */
 
 .skill-filters {
     display: flex;
@@ -831,9 +788,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   SKILL PANELS
-================================= */
+/* skill panels */
 
 .skill-panel {
     height: 100%;
@@ -870,9 +825,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   SKILL TAGS
-================================= */
+/* skill tags */
 
 .skill-tags {
     display: flex;
@@ -890,18 +843,14 @@ working mobile fixes
 }
 
 
-/* =================================
-   SKILL FILTER VISIBILITY
-================================= */
+/* skill filter visibility */
 
 .skill-group.hidden {
     display: none;
 }
 
 
-/* =================================
-   ACHIEVEMENTS
-================================= */
+/* achievements */
 
 .achievements-block {
     margin-top: 85px;
@@ -950,9 +899,8 @@ working mobile fixes
 }
 
 
-/* =================================
-   SKILLS RESPONSIVENESS
-================================= */
+/* skills responsiveness */
+
 
 @media (max-width: 767px) {
 
@@ -976,9 +924,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   CONTACT SECTION
-================================= */
+/* contact section */
 
 .contact-layout {
     display: grid;
@@ -998,9 +944,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   CONTACT LINKS
-================================= */
+/* contact links */
 
 .contact-links {
     border-top: 1px solid var(--border);
@@ -1048,9 +992,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   CONTACT MODAL
-================================= */
+/*contact modal*/
 
 .contact-modal {
     background-color: #141414;
@@ -1106,9 +1048,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   HOBBIES & INTERESTS
-================================= */
+/* interests*/
 
 .hobbies-intro {
     max-width: 650px;
@@ -1153,9 +1093,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   FOOTER
-================================= */
+/*footer*/
 
 .site-footer {
     background-color: #050505;
@@ -1213,8 +1151,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   Contact */
+/*Contact */
 
 @media (max-width: 767px) {
 
@@ -1225,8 +1162,7 @@ working mobile fixes
 }
 
 
-/* =================================
-   Interests */
+/*Interests again*/
 
 .interest-item {
     height: 100%;
@@ -1266,9 +1202,7 @@ working mobile fixes
 }
 
 
-/* =========================================
-   Project images
-========================================= */
+/*Project images*/
 
 .project-card {
     height: 100%;
