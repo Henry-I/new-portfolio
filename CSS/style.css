@@ -1214,7 +1214,7 @@ working mobile fixes
 
 
 /* =================================
-   CONTACT */
+   Contact */
 
 @media (max-width: 767px) {
 
@@ -1226,8 +1226,7 @@ working mobile fixes
 
 
 /* =================================
-   HOBBIES & INTERESTS
-================================= */
+   Interests */
 
 .interest-item {
     height: 100%;
@@ -1264,4 +1263,127 @@ working mobile fixes
     object-fit: cover;
     object-position: center 35%;
     border-radius: 12px;
+}
+
+
+/* =========================================
+   Project images
+========================================= */
+
+.project-card {
+    height: 100%;
+    overflow: hidden;
+    background-color: var(--card-background);
+}
+
+
+.project-visual {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    min-height: 230px;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    background-color: #F2F2F2;
+    color: #171717;
+}
+
+.project-visual > img {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    width: 58%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    opacity: 0.9;
+    z-index: 0;
+}
+
+.project-visual::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        #F2F2F2 0%,
+        rgba(242, 242, 242, 0.96) 35%,
+        rgba(242, 242, 242, 0.25) 100%
+    );
+
+    z-index: 1;
+    pointer-events: none;
+}
+
+.project-visual > *:not(img) {
+    position: relative;
+    z-index: 2;
+}
+
+.visual-label {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.visual-caption {
+    color: #171717;
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-top: auto;
+}
+
+/* Project links*/
+
+.project-visual a {
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    margin-top: 8px;
+}
+
+.project-visual a:hover {
+    color: var(--accent-hover);
+}
+
+.project-content {
+    position: relative;
+    z-index: 2;
+    background-color: var(--card-background);
+    padding: 25px;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 576px) {
+    .project-visual {
+        min-height: 200px;
+        padding: 20px;
+    }
+
+    .project-visual > img {
+        width: 65%;
+    }
+
+    .visual-caption {
+        font-size: 1rem;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
 }
